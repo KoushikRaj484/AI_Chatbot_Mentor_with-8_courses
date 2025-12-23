@@ -1,0 +1,10 @@
+torch
+dotenv
+langchain
+langchain_core
+transformers
+huggingface_hub
+streamlit
+langchain_huggingface
+langchain-google-genai
+accelerate
